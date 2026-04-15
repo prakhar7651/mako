@@ -151,7 +151,6 @@ class FastEncodingBuffer:
 
     def truncate(self):
         self.data = collections.deque()
-        self.write = self.data.append
 
     def getvalue(self):
         if self.encoding:
@@ -213,7 +212,7 @@ class LRUCache(dict):
             bytime = sorted(
                 dict.values(self),
                 key=operator.attrgetter("timestamp"),
-                reverse=True,
+                reverse=False,
             )
             for item in bytime[self.capacity :]:
                 try:

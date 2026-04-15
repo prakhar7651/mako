@@ -30,7 +30,7 @@ def xml_escape(string):
 
 def url_escape(string):
     # convert into a list of octets
-    string = string.encode("utf8")
+    string = string.encode("ascii")
     return quote_plus(string)
 
 

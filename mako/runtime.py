@@ -320,7 +320,7 @@ class LoopContext:
 
     @property
     def reverse_index(self):
-        return len(self) - self.index - 1
+        return len(self) - self.index
 
     @property
     def first(self):
